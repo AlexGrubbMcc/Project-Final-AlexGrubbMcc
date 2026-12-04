@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See what goes into the Classic Blaze Burger and try the demo cart.">
+    <title>Man Made Burgers | The Classic Blaze Burger</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="page-width header-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Man Made Burgers home" width="56" height="56">
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Mission</a>
+                <a href="product.html" aria-current="page">Our Menu</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-width product-page" id="main">
+        <div class="product-heading">
+            <h1>The Classic Blaze Burger</h1>
+            <p>Charred on the grill, stacked with cheddar, and finished with smoky pepper sauce.</p>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-photos">
+                <img class="feature-photo" src="images/classic-blaze.webp" alt="Classic Blaze Burger and fries on a wooden board" width="1000" height="667">
+                <figure>
+                    <img src="images/classic-blaze-detail.webp" alt="Close-up of the sesame bun, grilled patty, cheddar, and toppings" width="556" height="494">
+                    <figcaption>A closer look at the Classic Blaze</figcaption>
+                </figure>
+            </div>
+
+            <div class="product-info">
+                <p class="price">$9.50</p>
+                <form id="cart-form">
+                    <label for="quantity">Quantity</label>
+                    <div class="cart-actions">
+                        <select id="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                        <button class="button" type="submit">Add to cart</button>
+                    </div>
+                    <p class="status" id="cart-status" role="status">Demo cart: 0 burgers</p>
+                </form>
+
+                <section class="product-details" aria-labelledby="details-heading">
+                    <h2 id="details-heading">Burger details</h2>
+                    <div class="tabs" role="tablist" aria-label="Burger details">
+                        <button id="flavor-tab" type="button" role="tab" aria-controls="flavor" aria-selected="true">Flavor</button>
+                        <button id="ingredients-tab" type="button" role="tab" aria-controls="ingredients" aria-selected="false" tabindex="-1">Ingredients</button>
+                        <button id="sides-tab" type="button" role="tab" aria-controls="sides" aria-selected="false" tabindex="-1">Sides</button>
+                    </div>
+                    <div class="tab-panel" id="flavor" role="tabpanel" aria-labelledby="flavor-tab" tabindex="0">
+                        <p>A smoky first bite with a little heat at the end. Fresh lettuce and tomato balance the grilled beef and cheddar.</p>
+                    </div>
+                    <div class="tab-panel" id="ingredients" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0" hidden>
+                        <p>Grilled beef, cheddar, lettuce, tomato, red onion, pickles, and smoky pepper sauce on a toasted sesame bun.</p>
+                    </div>
+                    <div class="tab-panel" id="sides" role="tabpanel" aria-labelledby="sides-tab" tabindex="0" hidden>
+                        <p>Try it with crispy fries. The photo shows a serving suggestion. The listed price is for the burger.</p>
+                    </div>
+                </section>
+
+                <section class="burger-questions" aria-labelledby="questions-heading">
+                    <h2 id="questions-heading">Good to know</h2>
+                    <details name="burger-questions">
+                        <summary>How spicy is it?</summary>
+                        <p>The pepper sauce gives it a medium kick.</p>
+                    </details>
+                    <details name="burger-questions">
+                        <summary>What kind of bun comes with it?</summary>
+                        <p>It comes on a toasted sesame seed bun.</p>
+                    </details>
+                    <details name="burger-questions">
+                        <summary>What happens when I add one?</summary>
+                        <p>The demo cart counts the burgers you add while you’re on this page.</p>
+                    </details>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="page-width footer-inner">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Man Made Burgers home" width="48" height="48">
+            </a>
+            <nav aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">Our Mission</a>
+                <a href="product.html">Our Menu</a>
+            </nav>
+            <div class="social-logos">
+                <img src="images/facebook.png" alt="Facebook" width="24" height="24">
+                <img src="images/instagram.png" alt="Instagram" width="24" height="24">
+                <img src="images/tiktok.png" alt="TikTok" width="24" height="24">
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

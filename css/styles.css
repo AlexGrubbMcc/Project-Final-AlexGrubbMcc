@@ -284,6 +284,117 @@ input, select {
     margin: 0;
 }
 
+.product-page {
+    padding: 2.75rem 0 3rem;
+}
+
+.product-heading {
+    margin-bottom: 1.75rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+    gap: 1.75rem;
+}
+
+.product-photos figure {
+    width: 13rem;
+    max-width: 100%;
+    margin: 1rem 0 0;
+    font-size: 0.95rem;
+}
+
+.product-photos figure img {
+    border: 2px solid var(--black);
+}
+
+.product-photos figcaption {
+    margin-top: 0.3rem;
+}
+
+.product-info {
+    min-width: 0;
+    padding: 1.5rem;
+    border: 2px solid var(--black);
+    border-radius: 0.75rem;
+    background: var(--yellow);
+}
+
+.price {
+    margin: 0 0 1rem;
+    font: 900 2.25rem "Arial Black", Arial, sans-serif;
+}
+
+.cart-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.35rem;
+}
+
+.cart-actions .button {
+    margin: 0;
+}
+
+.product-details, .burger-questions {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 2px solid var(--black);
+}
+
+.product-details h2, .burger-questions h2 {
+    margin-bottom: 0.85rem;
+    font-size: 1.35rem;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.tabs button {
+    padding: 0.55rem 0.75rem;
+    border: 2px solid var(--black);
+    border-radius: 0.25rem;
+    background: var(--white);
+    color: var(--black);
+    font: bold 0.9rem Arial, sans-serif;
+    cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+    background: var(--black);
+    color: var(--white);
+    outline-color: var(--black);
+}
+
+.tab-panel {
+    margin-top: 0.65rem;
+    padding: 0.8rem;
+    background: var(--white);
+}
+
+.tab-panel p, details p {
+    margin: 0;
+}
+
+details {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--black);
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    padding: 0.45rem 0 0.25rem;
+}
+
 @media (max-width: 700px) {
     h1 {
         font-size: 2.35rem;
@@ -313,6 +424,18 @@ input, select {
         grid-template-columns: 1fr;
         gap: 1.25rem;
         padding: 1.75rem 0;
+    }
+
+    .product-page {
+        padding: 1.75rem 0 2rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-info {
+        padding: 1rem;
     }
 
     .footer-inner {
