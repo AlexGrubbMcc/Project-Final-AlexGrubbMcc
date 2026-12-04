@@ -219,6 +219,71 @@ nav a:hover, nav a[aria-current="page"] {
     color: var(--white);
 }
 
+.about-story, .signup-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 2.5rem;
+    padding: 3rem 0;
+}
+
+.about-story img {
+    border: 3px solid var(--black);
+}
+
+.about-section {
+    background: var(--yellow);
+}
+
+.about-note {
+    padding: 2.5rem 0;
+}
+
+.about-note p {
+    max-width: 58ch;
+    margin-bottom: 0.85rem;
+}
+
+#signup-form {
+    padding: 1.35rem;
+    border: 2px solid var(--black);
+    border-radius: 0.75rem;
+    background: var(--yellow);
+}
+
+label {
+    display: block;
+    font: bold 1rem Arial, sans-serif;
+}
+
+input, select {
+    min-height: 2.75rem;
+    padding: 0.55rem;
+    border: 2px solid var(--black);
+    border-radius: 0.3rem;
+    background: var(--white);
+    color: var(--black);
+    font: 1rem Arial, sans-serif;
+}
+
+#signup-form input, #signup-form select {
+    display: block;
+    width: 100%;
+    margin: 0.35rem 0 1rem;
+}
+
+#signup-form .button {
+    margin-top: 0;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.status:empty {
+    margin: 0;
+}
+
 @media (max-width: 700px) {
     h1 {
         font-size: 2.35rem;
@@ -242,6 +307,12 @@ nav a:hover, nav a[aria-current="page"] {
         grid-template-columns: 1fr;
         gap: 1.25rem;
         padding: 1.75rem 0 2rem;
+    }
+
+    .about-story, .signup-section {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding: 1.75rem 0;
     }
 
     .footer-inner {
