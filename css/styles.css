@@ -126,10 +126,9 @@ nav a:hover, nav a[aria-current="page"] {
 
 .hero-photo {
     width: 100%;
-    height: auto;
-    max-height: 70vh;
+    aspect-ratio: 1.9;
     object-fit: cover;
-    object-position: center 48%;
+    object-position: center 22%;
 }
 
 .hero-caption {
@@ -451,7 +450,7 @@ details p {
     }
 
     .hero-photo {
-        max-height: none;
+        aspect-ratio: auto;
     }
 
     .menu-icons {
