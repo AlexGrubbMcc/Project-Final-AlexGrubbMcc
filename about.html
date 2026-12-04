@@ -7,7 +7,6 @@
     <title>Man Made Burgers | Our Mission</title>
     <link rel="icon" href="images/favicon.png" type="image/png">
     <link rel="stylesheet" href="css/styles.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -17,9 +16,11 @@
                 <img src="images/logo.png" alt="Man Made Burgers home" width="56" height="56">
             </a>
             <nav aria-label="Main navigation">
-                <a href="index.html">Home</a>
-                <a href="about.html" aria-current="page">Our Mission</a>
-                <a href="product.html">Our Menu</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" aria-current="page">Our Mission</a></li>
+                    <li><a href="product.html">Our Menu</a></li>
+                </ul>
             </nav>
         </div>
     </header>
@@ -46,7 +47,7 @@
                 <h2 id="signup-title">Join the burger list</h2>
                 <p>Tell us what you’d like to hear about. This is a demo signup for the Man Made Burgers concept.</p>
             </div>
-            <form id="signup-form">
+            <form class="contact-form" id="signup-form">
                 <label for="full-name">Full name</label>
                 <input type="text" id="full-name" autocomplete="name" required>
 
@@ -73,9 +74,11 @@
                 <img src="images/logo.png" alt="Man Made Burgers home" width="48" height="48">
             </a>
             <nav aria-label="Footer navigation">
-                <a href="index.html">Home</a>
-                <a href="about.html">Our Mission</a>
-                <a href="product.html">Our Menu</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Mission</a></li>
+                    <li><a href="product.html">Our Menu</a></li>
+                </ul>
             </nav>
             <div class="social-logos">
                 <img src="images/facebook.png" alt="Facebook" width="24" height="24">
@@ -84,5 +87,7 @@
             </div>
         </div>
     </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>

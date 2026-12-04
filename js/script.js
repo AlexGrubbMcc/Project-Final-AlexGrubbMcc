@@ -1,63 +1,47 @@
-const signupForm = document.querySelector("#signup-form");
+$(function () {
+    // Show the first product tab when the page opens.
+    $(".tab-panel").hide();
+    $(".tab-panel").first().show();
 
-// Run the signup code only on the page with this form.
-if (signupForm) {
-    signupForm.addEventListener("submit", function (event) {
-        event.preventDefault();
-        signupForm.reset();
-        document.querySelector("#signup-status").textContent = "Thanks! You completed the demo signup.";
+    $(".tab-button").click(function () {
+        const panelId = $(this).data("tab");
+
+        $(".tab-button").removeClass("tab-active").attr("aria-pressed", "false");
+        $(this).addClass("tab-active").attr("aria-pressed", "true");
+        $(".tab-panel").hide();
+        $("#" + panelId).show();
     });
-}
 
-const cartForm = document.querySelector("#cart-form");
-let burgerCount = 0;
+    // The answer is the next element after its question button.
+    $(".faq-answer").hide();
 
-if (cartForm) {
-    cartForm.addEventListener("submit", function (event) {
+    $(".faq-question").click(function () {
+        const question = $(this);
+        const otherQuestion = $(".faq-open").not(this);
+
+        otherQuestion.removeClass("faq-open").attr("aria-expanded", "false");
+        otherQuestion.next(".faq-answer").stop(true, true).hide();
+
+        question.toggleClass("faq-open");
+        question.attr("aria-expanded", question.hasClass("faq-open"));
+        question.next(".faq-answer").stop(true, true).slideToggle();
+    });
+
+    // Keep the signup on this page and show its confirmation.
+    $("#signup-form").on("submit", function (event) {
         event.preventDefault();
-        const quantity = Number(document.querySelector("#quantity").value);
+        this.reset();
+        $("#signup-status").text("Thanks! You completed the demo signup.");
+    });
+
+    // Count the burgers added while this product page is open.
+    let burgerCount = 0;
+
+    $("#cart-form").on("submit", function (event) {
+        event.preventDefault();
+        const quantity = Number($("#quantity").val());
         burgerCount = burgerCount + quantity;
         const burgerWord = burgerCount === 1 ? "burger" : "burgers";
-        document.querySelector("#cart-status").textContent =
-            "Demo cart: " + burgerCount + " " + burgerWord;
-    });
-}
-
-const tabs = document.querySelectorAll('[role="tab"]');
-
-// Each tab's aria-controls value matches the ID of its panel.
-function showTab(tabToShow) {
-    for (const tab of tabs) {
-        const isSelected = tab === tabToShow;
-        const panel = document.getElementById(tab.getAttribute("aria-controls"));
-        tab.setAttribute("aria-selected", isSelected);
-        tab.tabIndex = isSelected ? 0 : -1;
-        panel.hidden = !isSelected;
-    }
-}
-
-tabs.forEach(function (tab, index) {
-    tab.addEventListener("click", function () {
-        showTab(tab);
-    });
-
-    tab.addEventListener("keydown", function (event) {
-        let nextIndex = index;
-
-        if (event.key === "ArrowRight") {
-            nextIndex = (index + 1) % tabs.length;
-        } else if (event.key === "ArrowLeft") {
-            nextIndex = (index + tabs.length - 1) % tabs.length;
-        } else if (event.key === "Home") {
-            nextIndex = 0;
-        } else if (event.key === "End") {
-            nextIndex = tabs.length - 1;
-        } else {
-            return;
-        }
-
-        event.preventDefault();
-        showTab(tabs[nextIndex]);
-        tabs[nextIndex].focus();
+        $("#cart-status").text("Demo cart: " + burgerCount + " " + burgerWord);
     });
 });
