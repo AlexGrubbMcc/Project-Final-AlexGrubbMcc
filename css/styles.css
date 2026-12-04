@@ -1,0 +1,268 @@
+:root {
+    --orange: #f69a48;
+    --yellow: #fff4a5;
+    --green: #7af27a;
+    --black: #15100d;
+    --white: #fffaf0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--orange);
+    color: var(--black);
+    font-family: Georgia, serif;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3 {
+    margin: 0;
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.045em;
+    line-height: 1.05;
+}
+
+h1 {
+    font-size: 3.25rem;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 2.25rem;
+}
+
+p {
+    margin: 0.75rem 0 0;
+}
+
+a {
+    color: inherit;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, summary:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: absolute;
+    top: 0;
+    left: 1rem;
+    z-index: 1;
+    padding: 0.6rem 1rem;
+    background: var(--white);
+    transform: translateY(-110%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.page-width {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.site-header, .site-footer {
+    background: var(--black);
+    color: var(--white);
+}
+
+.header-inner, .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4.75rem;
+    padding: 0.6rem 0;
+}
+
+.brand {
+    flex: 0 0 auto;
+}
+
+.site-header nav, .site-footer nav, .social-logos {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+}
+
+nav a {
+    padding: 0.35rem 0;
+    font: bold 0.9rem Arial, sans-serif;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+    color: var(--orange);
+    text-decoration: underline;
+    text-underline-offset: 0.4rem;
+}
+
+.social-logos {
+    gap: 0.65rem;
+}
+
+.social-logos img {
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: contain;
+}
+
+.hero-photo {
+    width: 100%;
+    height: auto;
+    max-height: 70vh;
+    object-fit: cover;
+    object-position: center 48%;
+}
+
+.hero-caption {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 1.75rem 0 2rem;
+    border-bottom: 2px solid var(--black);
+}
+
+.text-link {
+    font-weight: bold;
+    text-underline-offset: 0.25rem;
+}
+
+.menu-section {
+    padding: 1.75rem 0 2.5rem;
+}
+
+.menu-section h2 {
+    font-size: 1.35rem;
+}
+
+.menu-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    list-style: none;
+    font: bold 0.95rem Arial, sans-serif;
+    text-align: center;
+}
+
+.menu-icons li {
+    min-width: 5rem;
+}
+
+.menu-icons img {
+    width: 4.25rem;
+    height: 4.25rem;
+    margin: 0 auto 0.55rem;
+    object-fit: contain;
+}
+
+.feature {
+    background: var(--yellow);
+}
+
+.feature-inner {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 3rem 0;
+}
+
+.feature-photo {
+    width: 100%;
+    border: 3px solid var(--black);
+}
+
+.feature-intro {
+    margin: 0 0 0.5rem;
+    font-style: italic;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.65rem 1.2rem;
+    border: 2px solid var(--black);
+    border-radius: 2rem;
+    background: var(--green);
+    color: var(--black);
+    font: bold 1rem Arial, sans-serif;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: var(--black);
+    color: var(--white);
+}
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 2.35rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .site-header nav, .site-footer nav {
+        gap: 0.2rem 0.85rem;
+    }
+
+    .hero-caption {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.65rem;
+    }
+
+    .feature-inner {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding: 1.75rem 0 2rem;
+    }
+
+    .footer-inner {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-hero picture {
+        display: block;
+        width: 90%;
+        margin: 1rem auto 0;
+    }
+
+    .hero-photo {
+        max-height: none;
+    }
+
+    .menu-icons {
+        max-width: 19rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
